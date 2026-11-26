@@ -1,0 +1,6 @@
+{
+  "name": "Agentic AI Risk Matrix Generator",
+  "description": "Kurumsal süreç haritalarını beş aşamada analiz ederek Agentic AI Risk–Kontrol–Aksiyon Matrisi oluşturan yapay zekâ destekli iş akışı uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
