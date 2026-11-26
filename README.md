@@ -1,6 +1,8 @@
 # Agentic AI Risk Matrix Generator
 
-A full-stack (React + Express + Gemini API) web application that analyzes enterprise process maps through a five-stage, human-in-the-loop workflow to produce an **Agentic AI Risk–Control–Action Matrix**.
+## Description
+
+Agentic AI Risk Matrix Generator is a full-stack web application (React, Express, and Gemini API) that turns uploaded enterprise process maps (`PDF`, `PPTX`, `PNG`, `JPG/JPEG`) into a structured **Agentic AI Risk–Control–Action Matrix** through a five-stage, human-in-the-loop workflow. Users can review, edit, and approve each stage's output—from scenario generation and metadata cards to risk registers, control matrices, and validation reports—and export the final matrix as a CSV file.
 
 ## Features
 
